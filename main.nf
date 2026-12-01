@@ -18,7 +18,6 @@
 include { BAMTOFASTQ              } from './workflows/bamtofastq'
 include { SAMTOOLS_FAIDX          } from './modules/nf-core/samtools/faidx'
 include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_bamtofastq_pipeline'
-include { getReferenceNames       } from 'plugin/nf-core-utils'
 include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_bamtofastq_pipeline'
 
 /*
@@ -93,12 +92,11 @@ workflow {
         params.show_hidden,
         params.monochrome_logs,
         params.genome,
-        params.genomes,
         params.igenomes_ignore,
         params.references,
         params.references_datasheets_path,
         references_schema,
-        params.subMap(getReferenceNames(schema: references_schema)),
+        params,
     )
 
     def references = PIPELINE_INITIALISATION.out.references.getVal()

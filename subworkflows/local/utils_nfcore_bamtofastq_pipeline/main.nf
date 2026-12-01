@@ -37,12 +37,11 @@ workflow PIPELINE_INITIALISATION {
     show_hidden // boolean: Show hidden parameters in the help message
     monochrome_logs // boolean: Disable ANSI colour codes in log output
     genome // string: iGenomes key, or datasheet name with igenomes_ignore
-    genomes // map: iGenomes catalogue
     igenomes_ignore // boolean: Read --genome as a datasheet name
     references_datasheet // string: Path to a references datasheet
     references_datasheets_path // string: Location of the datasheets used with igenomes_ignore
     references_schema // string: Path to the references datasheet schema
-    references_params // map: Reference params: null reads the datasheet or genome config, false turns one off
+    pipeline_params // map: Pipeline params: getReferences() reads the reference params, genome and genomes from it
 
     main:
 
@@ -119,7 +118,7 @@ workflow PIPELINE_INITIALISATION {
     def references_resolved = getReferences(
         schema: references_schema,
         rows: references_path ? samplesheetToList(references_path, references_schema, unrecognisedHeaders: 'skip') : null,
-        params: references_params + [genome: genome, genomes: genomes],
+        params: pipeline_params,
     )
 
     //
