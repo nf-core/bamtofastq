@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [#149](https://github.com/nf-core/bamtofastq/pull/149) - Add GATK.GRCh38 and test genome keys to igenomes.config
 - [#158](https://github.com/nf-core/bamtofastq/pull/158) - Add fasta_fai for iGenomes entries
 - [#159](https://github.com/nf-core/bamtofastq/pull/159) - Add `--references` datasheet input (alternative to iGenomes)
+- [#173](https://github.com/nf-core/bamtofastq/pull/173) - Add `tests/lib/UTILS.groovy` and use it for pipeline tests
 
 ### `Changed`
 
