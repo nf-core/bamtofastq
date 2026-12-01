@@ -119,9 +119,7 @@ workflow PIPELINE_INITIALISATION {
     def references_resolved = getReferences(
         schema: references_schema,
         rows: references_path ? samplesheetToList(references_path, references_schema, unrecognisedHeaders: 'skip') : null,
-        params: references_params,
-        genome: genome,
-        genomes: genomes,
+        params: references_params + [genome: genome, genomes: genomes],
     )
 
     //
