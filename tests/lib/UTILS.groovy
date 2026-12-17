@@ -15,6 +15,7 @@ class UTILS {
         // These strings are not stable and should be ignored
         def snapshot_ignore_list = [
             "Downloading plugin",
+            "getReferences() is beta",
             "Pulling Singularity image",
             "Staging foreign file",
             "Unrecognized config option 'manifest.diagram'",

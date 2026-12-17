@@ -1,3 +1,5 @@
+def projectDir = new File('.').absolutePath
+
 nextflow_pipeline {
 
     name "Test pipeline"
@@ -8,6 +10,15 @@ nextflow_pipeline {
             name: "-profile test --input test_cram_samplesheet.csv",
             params: [
                 input: 'https://raw.githubusercontent.com/nf-core/test-datasets/bamtofastq/samplesheet/test_cram_samplesheet.csv',
+            ],
+        ],
+        [
+            name: "-profile test --input test_cram_samplesheet.csv --references",
+            params: [
+                input: 'https://raw.githubusercontent.com/nf-core/test-datasets/bamtofastq/samplesheet/test_cram_samplesheet.csv',
+                genome: null,
+                references: "${projectDir}/tests/assets/cram.yml",
+                references_base_path: 'https://raw.githubusercontent.com/nf-core/test-datasets/modules/data',
             ],
         ],
     ]
