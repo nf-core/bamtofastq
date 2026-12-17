@@ -32,7 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [#175](https://github.com/nf-core/bamtofastq/pull/175) - Add the bioconda channel to the CI conda setup
 - [#176](https://github.com/nf-core/bamtofastq/pull/176) - Pin `nf-schema@3.0.0` in the AWS full test launch config, matching `nextflow.config`
 - [#178](https://github.com/nf-core/bamtofastq/pull/178) - Run BAM input without a reference again
-- [#179](https://github.com/nf-core/bamtofastq/pull/179) - Drop `aws.client.anonymous` from `nextflow.config`, as in the template: it made the AWS full test write its work-dir anonymously
+- [#179](https://github.com/nf-core/bamtofastq/pull/179) - Drop `aws.client.anonymous` from `nextflow.config`
 
 ### `Removed`
 
