@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [#149](https://github.com/nf-core/bamtofastq/pull/149) - Fix test profile to contain fasta reference
 - [#174](https://github.com/nf-core/bamtofastq/pull/174) - Prepare release 2.3.0
 - [#175](https://github.com/nf-core/bamtofastq/pull/175) - Add the bioconda channel to the CI conda setup
+- [#176](https://github.com/nf-core/bamtofastq/pull/176) - Pin `nf-schema@3.0.0` in the AWS full test launch config, matching `nextflow.config`
 
 ### `Removed`
 
