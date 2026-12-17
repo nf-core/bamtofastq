@@ -86,24 +86,25 @@
                 "test2.stats:md5,5fb2e69c6c9630f6998d2c57c0e564a8"
             ],
             "No BAM files",
-            "No CRAM files"
+            "No warnings"
         ],
-        "timestamp": "2026-11-18T13:25:06.916112905",
+        "timestamp": "2026-12-17T13:25:33.329077163",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.10.0"
+            "nextflow": "26.04.0"
         }
     },
     "-profile test --references with --genome": {
         "content": [
+            "No warnings",
             [
                 "ERROR ~ Use either --references or --genome, not both."
             ]
         ],
-        "timestamp": "2026-11-12T19:09:42.434176144",
+        "timestamp": "2026-12-17T13:24:39.852153646",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.10.0"
+            "nextflow": "26.04.0"
         }
     },
     "-profile test --references fasta and fasta_fai": {
@@ -193,12 +194,12 @@
                 "test2.stats:md5,5fb2e69c6c9630f6998d2c57c0e564a8"
             ],
             "No BAM files",
-            "No CRAM files"
+            "No warnings"
         ],
-        "timestamp": "2026-11-18T13:24:36.114989356",
+        "timestamp": "2026-12-17T13:24:30.705342397",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.10.0"
+            "nextflow": "26.04.0"
         }
     }
 }

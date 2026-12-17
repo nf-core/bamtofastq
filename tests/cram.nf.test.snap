@@ -170,12 +170,12 @@
                 "test2.stats:md5,4e30ebdb96f5f5e6c53cfaaf50a75fd0"
             ],
             "No BAM files",
-            "No CRAM files"
+            "No warnings"
         ],
-        "timestamp": "2026-11-18T13:24:09.94666117",
+        "timestamp": "2026-12-17T13:26:15.113840737",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.10.0"
+            "nextflow": "26.04.0"
         }
     }
 }
