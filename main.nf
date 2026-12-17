@@ -43,9 +43,9 @@ workflow NFCORE_BAMTOFASTQ {
     samplesheet // channel: samplesheet read in from --input
 
     main:
-    // [meta, fasta, fai] for the run; empty when no reference
+    // [meta, fasta, fai] for the run; a value with empty files when no reference, so BAM input still runs
     if (!params.fasta) {
-        ch_references = channel.empty()
+        ch_references = channel.value([[id: 'no_ref'], [], []])
     }
     else if (params.fasta_fai) {
         ch_references = channel.fromPath(params.fasta)
