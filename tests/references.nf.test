@@ -3,18 +3,21 @@ nextflow_pipeline {
     name "Test pipeline"
     script "../main.nf"
 
+    // Pin the datasheets so snapshots do not change with references-datasheets updates
+    def references_datasheets_path = 'https://raw.githubusercontent.com/nf-core/references-datasheets/1f41625b1baa1e202e5b5fc23963e07240eb359d/genomes/Homo_sapiens'
+
     def test_scenario = [
         [
             name: "-profile test --references fasta and fasta_fai",
             params: [
                 genome: null,
-                references: 'https://raw.githubusercontent.com/nf-core/references-datasheets/latest/genomes/Homo_sapiens/nf-core/GRCh38_chr21.yml',
+                references: "${references_datasheets_path}/nf-core/GRCh38_chr21.yml",
             ],
         ],
         [
             name: "-profile test --references with --genome",
             params: [
-                references: 'https://raw.githubusercontent.com/nf-core/references-datasheets/latest/genomes/Homo_sapiens/nf-core/GRCh38_chr21.yml',
+                references: "${references_datasheets_path}/nf-core/GRCh38_chr21.yml",
             ],
             failure: true,
             snapshot: 'stdout,stderr',
@@ -24,7 +27,7 @@ nextflow_pipeline {
             name: "-profile test --genome with igenomes_ignore",
             params: [
                 igenomes_ignore: true,
-                references_datasheets_path: 'https://raw.githubusercontent.com/nf-core/references-datasheets/latest/genomes/Homo_sapiens',
+                references_datasheets_path: references_datasheets_path,
                 genome: 'nf-core/GRCh38_chr21',
             ],
         ],
