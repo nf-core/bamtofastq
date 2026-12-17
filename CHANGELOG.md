@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
+- [#177](https://github.com/nf-core/bamtofastq/pull/177) - Keep the pipeline's plugins in the AWS full test; the nf-slack config no longer replaces them
 - [#149](https://github.com/nf-core/bamtofastq/pull/149) - Fix test profile to contain fasta reference
 - [#174](https://github.com/nf-core/bamtofastq/pull/174) - Prepare release 2.3.0
 - [#175](https://github.com/nf-core/bamtofastq/pull/175) - Add the bioconda channel to the CI conda setup
